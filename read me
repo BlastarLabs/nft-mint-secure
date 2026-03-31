@@ -1,0 +1,8 @@
+# Proje Adı
+
+Kısa açıklama: bu proje nft projesi base üzerinde
+
+## Kurulum
+```bash
+# örnek
+npm install
